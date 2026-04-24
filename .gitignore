@@ -1,0 +1,39 @@
+# Secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build
+dist/
+build/
+*.pyc
+__pycache__/
+
+# Oracle local state
+.awaken-state.json
+
+# Claude Code local (per-user) settings
+.claude/settings.local.json
